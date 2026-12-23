@@ -1,0 +1,41 @@
+{
+  "center": [
+    40.81538,
+    -73.04511
+  ],
+  "radius_m": 5000,
+  "cafes": 4,
+  "demand_anchors": 123,
+  "road_segments": 992,
+  "cafe_names": [
+    "Starbucks",
+    "Brendels of New York Bagel and Eatery",
+    "Roller Coasta Coffee",
+    "Starbucks"
+  ],
+  "top_sites": [
+    {
+      "rank": 1,
+      "score": 0.83,
+      "lat": 40.83031,
+      "lon": -73.0914
+    },
+    {
+      "rank": 2,
+      "score": 0.693,
+      "lat": 40.81131,
+      "lon": -73.07716
+    },
+    {
+      "rank": 3,
+      "score": 0.594,
+      "lat": 40.82895,
+      "lon": -73.08072
+    }
+  ],
+  "weights": {
+    "demand_anchors": 0.55,
+    "main_road_proximity": 0.3,
+    "existing_cafe_competition": -0.35
+  }
+}
